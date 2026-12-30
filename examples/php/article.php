@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://www.businessinsider.com/career-coaches-millennials-job-market-anxiety-quitting-2026-12',
+    'query' => 'https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/businessinsider/article?' . $params);

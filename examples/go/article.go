@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.businessinsider.com/career-coaches-millennials-job-market-anxiety-quitting-2026-12")
+	params.Set("query", "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/businessinsider/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

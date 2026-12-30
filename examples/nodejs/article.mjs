@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.businessinsider.com/career-coaches-millennials-job-market-anxiety-quitting-2026-12",
+  "query": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/businessinsider/article?${params}`, {
